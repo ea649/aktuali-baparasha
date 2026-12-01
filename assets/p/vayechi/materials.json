@@ -1,7 +1,10 @@
 {
 "pgisha": {
-"pages": ["pgisha-1.jpg", "pgisha-2.jpg", "pgisha-3.jpg", "pgisha-4.jpg", "pgisha-5.jpg", "pgisha-6.jpg", "pgisha-7.jpg", "pgisha-8.jpg"],
-"edit": "https://www.canva.com/design/DAHcbJKjfMA/edit",
+"pages": ["pgisha-m1.jpg", "pgisha-m2.jpg", "pgisha-m3.jpg", "pgisha-m4.jpg", "pgisha-m5.jpg", "pgisha-m6.jpg", "pgisha-m7.jpg", "pgisha-1.jpg", "pgisha-2.jpg", "pgisha-3.jpg", "pgisha-4.jpg", "pgisha-5.jpg", "pgisha-6.jpg", "pgisha-7.jpg", "pgisha-8.jpg"],
+"sections": [
+{ "title": "המצגת", "pages": ["pgisha-m1.jpg", "pgisha-m2.jpg", "pgisha-m3.jpg", "pgisha-m4.jpg", "pgisha-m5.jpg", "pgisha-m6.jpg", "pgisha-m7.jpg"], "edit": "https://notebook.google.com/notebook/ed12570d-4cb5-4249-af8d-3da7da0c5220" },
+{ "title": "הכרטיסיות", "pages": ["pgisha-1.jpg", "pgisha-2.jpg", "pgisha-3.jpg", "pgisha-4.jpg", "pgisha-5.jpg", "pgisha-6.jpg", "pgisha-7.jpg", "pgisha-8.jpg"], "edit": "https://www.canva.com/design/DAHcbJKjfMA/edit" }
+],
 "pdf": "pgisha.pdf"
 },
 "play": {
