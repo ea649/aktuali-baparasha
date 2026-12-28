@@ -39,7 +39,7 @@
   },
   "podcast": {
     "tagline": "ראיון עם אהרן ודף המאזינים",
-    "pages": ["podcast-1.jpg", "podcast-2.jpg", "podcast-3.jpg"],
+    "pages": ["podcast-1.jpg", "podcast-2.jpg"],
     "pdf": "podcast.pdf",
     "edit": "https://www.canva.com/design/DAHe_h0Cgh8/edit"
   },
